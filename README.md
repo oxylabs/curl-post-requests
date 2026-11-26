@@ -1,6 +1,6 @@
-[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=curl-post-requests-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/Affiliate-Universal-1090x275.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&utm_campaign=banner&groupid=877)
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -16,13 +16,13 @@
   * [Sending a file or multiple files via POST](#sending-a-file-or-multiple-files-via-post)
   * [Sending authentication credentials](#sending-authentication-credentials)
 
-cURL is a powerful command-line tool for transferring data over various network protocols, including HTTP, HTTPS, FTP, and more. Since POST is a request method of HTTP & HTTPS protocols, cURL makes sending POST requests a one-line command that you can [run in your terminal](https://oxylabs.io/resources/integrations/terminal) easily. 
+cURL is a powerful command-line tool for transferring data over various network protocols, including HTTP, HTTPS, FTP, and more. Since POST is a request method of HTTP & HTTPS protocols, cURL makes sending POST requests a one-line command that you can [run in your terminal](https://oxylabs.io/resources/integrations/terminal?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&groupid=877) easily. 
 
-Find the [full article](https://oxylabs.io/blog/curl-post-requests) on our website.
+Find the [full article](https://oxylabs.io/blog/curl-post-requests?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&groupid=877) on our website.
 
 ## Sending POST requests
 
-First, install cURL if you haven’t installed it already. You can find the installation instructions in our [How to Use cURL With Proxy](https://oxylabs.io/blog/curl-with-proxy) blog post.
+First, install cURL if you haven’t installed it already. You can find the installation instructions in our [How to Use cURL With Proxy](https://oxylabs.io/blog/curl-with-proxy?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&groupid=877) blog post.
 
 The basic syntax for sending a POST request using cURL is as below:
 
@@ -40,7 +40,7 @@ Like any HTTP request, POST requests created using cURL can also have custom hea
 curl -X POST -H "Content-Type: text/plain" -d "Hello" https://example.com/api
 ```
 
-In the above command, there’s an additional ```-H``` flag which lets users [send custom HTTP request headers via cURL](https://oxylabs.io/blog/curl-send-headers). In this case, by specifying the ```Content-Type``` header as ```text/plain``` you’re letting the web server know that the request body data is in TEXT format. 
+In the above command, there’s an additional ```-H``` flag which lets users [send custom HTTP request headers via cURL](https://oxylabs.io/blog/curl-send-headers?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&groupid=877). In this case, by specifying the ```Content-Type``` header as ```text/plain``` you’re letting the web server know that the request body data is in TEXT format. 
 
 ## Posting JSON
 
@@ -50,7 +50,7 @@ It’s also possible to send JSON data in the request body. All you need to do i
 curl -X POST -H "Content-Type: application/json" -d '{"key":"value"}' https://example.com/api
 ```
 
-If you need a straightforward way to create a JSON code from a cURL command, use this [cURL to JSON converter](https://oxylabs.io/tools/curl-converter/json).
+If you need a straightforward way to create a JSON code from a cURL command, use this [cURL to JSON converter](https://oxylabs.io/tools/curl-converter/json?utm_source=github&utm_medium=referral&utm_content=curl-post-requests&groupid=877).
 
 ## Posting XML
 
